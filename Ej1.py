@@ -1,5 +1,5 @@
-print("Mi nombre es: Jhamil")
-print("Mi apellido es: Choque")
+print("Mi nombre es: Alejandro")
+print("Mi apellido es: Zamora")
 print("Estoy aprendiendo python")
 #Crear variables en python
 
