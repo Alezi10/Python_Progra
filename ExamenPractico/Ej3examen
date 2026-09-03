@@ -1,0 +1,18 @@
+#Ejercicio3
+def function_imc(imc):
+    if imc<18.5:
+        print("tu imc es: ",imc,"peso saludable")
+    elif imc>18.5 and imc<24.9:
+        print("tu imc es: ",imc,"peso normal (saludable)")
+    elif imc >25.0 and imc<29.9:
+        print("tu imc es: ",imc,"con sobrepeso")
+    elif imc>=30:
+        print("tu imc es: ",imc,"gorlock")
+peso=int(input("ingrese su peso peso: "))
+altura=float(input("ingrese su latura: "))
+if peso>0:
+    altura=altura*altura
+    imc=peso/altura
+    function_imc(imc)
+else:
+    print("los kilos deben ser mayor a 0")

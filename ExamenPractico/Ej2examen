@@ -1,0 +1,17 @@
+#Ejercicio2
+lista=[]
+monto=int(input("ingrese cantidad de numeros: "))
+for i in range(monto):
+    monto=int(input("ingrese el numero: "))
+    lista.append(monto)
+
+
+pares=[]
+for i in range(len(lista)):
+    if lista[i]%2:
+        pass
+    else:
+        pares.append(lista[i])
+
+print("los pares son",pares)
+print("toda la lista es:",lista)
